@@ -376,7 +376,7 @@ preserve
           xlabel(0 `""Need," "Low" "Account.""' 1 `""Need," "High" "Account.""' 2.25 `""Productivity," "Low" "Account.""' 3.25 `""Productivity," "High" "Account.""', labsize(medlarge)) ///
           ytitle("Deviation", size(large)) ///
           yscale(range(0 (0.1) 1.0)) ///
-          ylabel(0 "0" 0.1 "0.1" 0.2 "0.2" 0.3 "0.3" 0.4 "0.4" 0.5 "0.5" 0.6 "0.6" 0.7 "0.7" 0.8 "0.8" 0.9 "0,9" 1 "1", labsize(medlarge) angle(horizontal)) ///
+          ylabel(0 "0" 0.1 "0.1" 0.2 "0.2" 0.3 "0.3" 0.4 "0.4" 0.5 "0.5" 0.6 "0.6" 0.7 "0.7" 0.8 "0.8" 0.9 "0.9" 1 "1", labsize(medlarge) angle(horizontal)) ///
           legend(off) ///
           graphregion(color(white)) ///
           saving(figure_7_b, replace)
@@ -540,7 +540,7 @@ preserve
           xtitle("Case (Productivity Scenario)", size(large)) ///
           xscale(range(0.5 14.5)) ///
           xlabel(1.5 "1" 4.5 "2" 7.5 "3" 10.5 "4" 13.5 "5", labsize(medlarge)) ///
-          ytitle("Abweichung", size(large)) ///
+          ytitle("Deviation", size(large)) ///
           yscale(range(`ymin' (0.1) `ymax')) ///
           ylabel(0 "0" 0.1 "0.1" 0.2 "0.2" 0.3 "0.3" 0.4 "0.4" 0.5 "0.5" 0.6 "0.6" 0.7 "0.7" 0.8 "0.8" 0.9 "0.9" 1 "1", labsize(medlarge) angle(horizontal)) ///
           legend(off) ///
